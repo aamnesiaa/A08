@@ -1,0 +1,141 @@
+/* San Joaquin Valley Town Hall – A08
+   Matthew Viray | © 2025 | Due: Tue Nov 11, 2025 */
+
+* { box-sizing: border-box; }
+html { font-size: 16px; }
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222;
+  background: #fff;
+  margin: 0;
+}
+img { max-width: 100%; height: auto; display: block; }
+
+.wrapper {
+  width: min(1000px, 92%);
+  margin: 0 auto;
+}
+
+header {
+  border-bottom: 2px solid #c9c9c9;
+  padding: 1rem 0 0.75rem 0;
+}
+header .branding {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+header .branding img {
+  width: 72px;
+  height: 72px;
+}
+header h1 {
+  font-size: 1.85rem;
+  line-height: 1.15;
+  margin: 0;
+}
+header .sub {
+  font-size: 1rem;
+  color: #444;
+  margin-top: .25rem;
+  font-weight: bold;
+}
+header .sub em {
+  font-style: normal;
+}
+header .sub sup { font-size: .7em; }
+
+main {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 2rem;
+  padding: 1rem 0 2rem;
+}
+
+aside {
+  border-right: 2px solid #e1e1e1;
+  padding-right: 1rem;
+}
+aside h2 {
+  font-size: 1.1rem;
+  margin-bottom: .75rem;
+}
+.speaker-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: .75rem;
+}
+.speaker-list li {
+  display: grid;
+  grid-template-columns: 60px 1fr;
+  gap: .5rem;
+  align-items: center;
+}
+.speaker-list img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+.speaker-list .month { display: block; font-size: .85rem; color: #444; }
+.speaker-list a { color: #0b4ea2; text-decoration: underline; }
+
+.content h2 {
+  font-size: 1.25rem;
+  margin: 0 0 .5rem 0;
+  color: #303030;
+}
+.content p { margin: .5rem 0; line-height: 1.5; }
+blockquote {
+  margin: .75rem 0;
+  padding-left: .75rem;
+  border-left: 4px solid #bdbdbd;
+  color: #555;
+  font-style: italic;
+}
+
+.rule { border: 0; border-top: 2px solid #d5d5d5; margin: 1rem 0; }
+.featured h2 { font-size: 1.3rem; margin-bottom: .25rem; }
+.featured h3 { font-size: 1.1rem; margin: 0 0 .5rem 0; color: #6a2a2a; }
+
+.featured .lead {
+  display: grid;
+  grid-template-columns: 1fr 260px;
+  gap: 1rem;
+  align-items: start;
+}
+.featured .lead img {
+  width: 260px;
+  border: 1px solid #cfcfcf;
+}
+.readmore { margin-top: .5rem; }
+.readmore a { color: #0b4ea2; }
+
+.packages h2 { font-size: 1.2rem; margin-top: .5rem; }
+.packages ul { margin: .5rem 0 0 1.25rem; }
+
+footer {
+  border-top: 2px solid #c9c9c9;
+  background: #6a2a2a;
+  color: #fff;
+  padding: .8rem 0;
+  text-align: center;
+  font-size: .95rem;
+}
+
+.small { font-size: .9rem; }
+.right { float: right; margin: 0 0 1rem 1rem; }
+.clearfix::after { content: ""; display: table; clear: both; }
+
+.speaker-page header { border-bottom: none; }
+.speaker-page main { display: block; }
+.speaker-hero {
+  float: right;
+  width: 320px;
+  max-width: 45%;
+  margin: 0 0 1rem 1rem;
+  border: 1px solid #d0d0d0;
+}
+.backlink { margin: 1rem 0; }
